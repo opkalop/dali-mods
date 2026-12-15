@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dali Mods</string>
+
+    <!-- Լեզվի ընտրություն -->
+    <string name="language_title">Ընտրեք լեզուն</string>
+    <string name="language_subtitle">Ծրագիրը այսպես կհայտնվի</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_hy">Հայերեն</string>
+    <string name="change_language">Փոխել լեզուն</string>
+
+    <!-- Գլխավոր էկրան -->
+    <string name="search_hint">Փնտրել խաղ</string>
+    <string name="games_title">Ձեր խաղերը</string>
+    <string name="no_games">Խաղեր չեն գտնվել</string>
+    <string name="no_games_hint">Տեղադրեք խաղ Google Play-ից, և այն կհայտնվի այստեղ</string>
+    <string name="badge_modded">Մոդը դրված է</string>
+    <string name="badge_update">Կա թարմացում</string>
+    <string name="refresh">Թարմացնել ցանկը</string>
+
+    <!-- Խաղի էկրան -->
+    <string name="scanning">Նայում ենք խաղին…</string>
+    <string name="scanning_search">Փնտրում ենք փող և այլ հնարավորություններ…</string>
+    <string name="scan_nothing">Այս խաղի համար դեռ չստացվեց</string>
+    <string name="scan_nothing_hint">Մենք չգտանք, թե ինչ կարելի է փոխել։ Փորձեք այլ խաղ։</string>
+    <string name="opt_money">Փող</string>
+    <string name="opt_money_desc">Խաղի սկզբում կլինի %1$s մետաղադրամ։</string>
+    <string name="opt_health">Անմահություն</string>
+    <string name="opt_health_desc">Առողջությունը չի պակասի։</string>
+    <string name="opt_damage">Ուժեղ հարված</string>
+    <string name="opt_damage_desc">Կերպարը ավելի շատ վնաս կհասցնի։</string>
+    <string name="make_mod">Սարքել մոդը</string>
+    <string name="choose_first">Սկզբում ընտրեք, թե ինչ միացնել</string>
+    <string name="back">Հետ</string>
+
+    <!-- Հաստատում -->
+    <string name="confirm_title">Վստա՞հ եք, որ ուզում եք սա անել</string>
+    <string name="confirm_replace">Հին խաղը կջնջվի, առաջընթացը կարող է կորչել։</string>
+    <string name="confirm_yes">Այո</string>
+    <string name="confirm_no">Ոչ</string>
+
+    <!-- Հավաքում -->
+    <string name="build_prepare">Պատրաստում ենք խաղը…</string>
+    <string name="build_patch">Փոխում ենք անհրաժեշտ արժեքները…</string>
+    <string name="build_pack">Հավաքում ենք խաղը…</string>
+    <string name="build_sign">Ստորագրում ենք…</string>
+    <string name="build_install">Տեղադրում ենք…</string>
+    <string name="build_done">Պատրաստ է!</string>
+    <string name="build_failed">Չստացվեց</string>
+    <string name="build_failed_hint">Խաղը չի փոխվել։ Փորձեք կրկին։</string>
+    <string name="play">Խաղալ</string>
+    <string name="close">Փակել</string>
+    <string name="install_unknown">Թույլատրեք հավելվածների տեղադրումը Dali Mods-ի համար կարգավորումներում</string>
+    <string name="open_settings">Բացել կարգավորումները</string>
+    <string name="split_unsupported">Այս խաղը տեղադրվում է մասերով և դեռ չի աջակցվում</string>
+
+    <!-- Այլ -->
+    <string name="what_changes">Ի՞նչ կփոխվի</string>
+    <string name="what_changes_title">Մոդի մանրամասները</string>
+    <string name="no_root_note">Ծրագիրը աշխատում է առանց root-ի։</string>
+</resources>

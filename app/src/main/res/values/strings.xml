@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dali Mods</string>
+
+    <!-- Выбор языка -->
+    <string name="language_title">Выберите язык</string>
+    <string name="language_subtitle">Так будет выглядеть программа</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_hy">Հայերեն</string>
+    <string name="change_language">Сменить язык</string>
+
+    <!-- Главный экран -->
+    <string name="search_hint">Поиск игры</string>
+    <string name="games_title">Ваши игры</string>
+    <string name="no_games">Игры не найдены</string>
+    <string name="no_games_hint">Установите игру из Google Play, и она появится здесь</string>
+    <string name="badge_modded">Мод стоит</string>
+    <string name="badge_update">Есть обновление</string>
+    <string name="refresh">Обновить список</string>
+
+    <!-- Экран игры -->
+    <string name="scanning">Смотрим игру…</string>
+    <string name="scanning_search">Ищем деньги и другие возможности…</string>
+    <string name="scan_nothing">Для этой игры пока не получилось</string>
+    <string name="scan_nothing_hint">Мы не нашли, что можно изменить. Попробуйте другую игру.</string>
+    <string name="opt_money">Деньги</string>
+    <string name="opt_money_desc">В начале игры будет %1$s монет.</string>
+    <string name="opt_health">Бессмертие</string>
+    <string name="opt_health_desc">Здоровье не будет уменьшаться.</string>
+    <string name="opt_damage">Сильный удар</string>
+    <string name="opt_damage_desc">Персонаж будет наносить больше урона.</string>
+    <string name="make_mod">Сделать мод</string>
+    <string name="choose_first">Сначала выберите, что включить</string>
+    <string name="back">Назад</string>
+
+    <!-- Подтверждение -->
+    <string name="confirm_title">Уверены, что хотите это сделать?</string>
+    <string name="confirm_replace">Старая игра будет удалена, прогресс может исчезнуть.</string>
+    <string name="confirm_yes">Да</string>
+    <string name="confirm_no">Нет</string>
+
+    <!-- Сборка -->
+    <string name="build_prepare">Готовим игру…</string>
+    <string name="build_patch">Меняем нужные значения…</string>
+    <string name="build_pack">Собираем игру…</string>
+    <string name="build_sign">Подписываем…</string>
+    <string name="build_install">Устанавливаем…</string>
+    <string name="build_done">Готово!</string>
+    <string name="build_failed">Не получилось</string>
+    <string name="build_failed_hint">Игра не изменилась. Попробуйте ещё раз.</string>
+    <string name="play">Играть</string>
+    <string name="close">Закрыть</string>
+    <string name="install_unknown">Разрешите установку приложений для Dali Mods в настройках</string>
+    <string name="open_settings">Открыть настройки</string>
+    <string name="split_unsupported">Эта игра ставится частями и пока не поддерживается</string>
+
+    <!-- Ещё -->
+    <string name="what_changes">Что изменится?</string>
+    <string name="what_changes_title">Подробности мода</string>
+    <string name="no_root_note">Приложение работает без root.</string>
+</resources>
